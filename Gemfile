@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # Rails framework
-gem "rails", "~> 8.1.1"
+gem "rails", "~> 8.1.2"
 
 # Database adapter (SQLite)
 gem "sqlite3", ">= 2.1"
